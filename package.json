@@ -1,33 +1,39 @@
 {
   "name": "webpack-boilerplate",
   "version": "1.0.0",
-  "description": "",
+  "description": "A modern, optimized Webpack 5 boilerplate with Tailwind CSS v4, hot module replacement, and production-ready configuration",
+  "type": "module",
   "main": "./src/index.js",
   "scripts": {
-    "dev": "webpack serve",
-    "build": "webpack --mode production"
+    "dev": "webpack serve --mode development --open",
+    "build": "webpack --mode production",
+    "build:dev": "webpack --mode development",
+    "watch": "webpack --mode development --watch",
+    "clean": "node -e \"require('fs').rmSync('dist', {recursive:true, force:true})\""
   },
+  "keywords": [
+    "webpack",
+    "webpack5",
+    "boilerplate",
+    "tailwindcss",
+    "postcss",
+    "frontend"
+  ],
   "author": "Dilukshan N",
   "license": "MIT",
   "devDependencies": {
     "css-loader": "^7.1.2",
     "html-webpack-plugin": "^5.6.4",
     "mini-css-extract-plugin": "^2.9.4",
-    "nodemon": "^3.1.11",
+    "postcss": "^8.5.6",
     "postcss-loader": "^8.2.0",
-    "postcss-preset-env": "^10.4.0",
     "style-loader": "^4.0.0",
     "webpack": "^5.102.1",
     "webpack-cli": "^6.0.1",
     "webpack-dev-server": "^5.2.2"
   },
   "dependencies": {
-    "@tailwindcss/cli": "^4.1.17",
     "@tailwindcss/postcss": "^4.1.17",
-    "axios": "^1.13.2",
-    "cors": "^2.8.5",
-    "express": "^5.1.0",
-    "postcss": "^8.5.6",
     "tailwindcss": "^4.1.17"
   }
 }
