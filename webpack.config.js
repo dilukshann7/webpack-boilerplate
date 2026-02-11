@@ -59,7 +59,9 @@ export default (env, argv) => {
         minify: !isDevelopment,
       }),
       new MiniCssExtractPlugin({
-        filename: isDevelopment ? "css/[name].css" : "css/[name].[contenthash:8].css",
+        filename: isDevelopment
+          ? "css/[name].css"
+          : "css/[name].[contenthash:8].css",
       }),
     ],
     optimization: {
