@@ -15,11 +15,6 @@ A modern, production-ready Webpack 5 boilerplate with Tailwind CSS v4, hot modul
 - **Clean Output** - Automatic dist folder cleanup on build
 - **Source Maps** - Development and production source map support
 
-## 📋 Prerequisites
-
-- [Node.js](https://nodejs.org/) (v14 or higher)
-- npm or yarn package manager
-
 ## Quick Start
 
 1. **Clone or download this repository**
