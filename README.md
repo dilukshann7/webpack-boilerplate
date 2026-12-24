@@ -1,6 +1,9 @@
 # Webpack 5 Boilerplate
 
-A modern, production-ready Webpack 5 boilerplate with Tailwind CSS v4, hot module replacement, and optimized build configuration. Perfect for quickly starting new frontend projects with best practices built-in.
+A small starter for plain JavaScript sites, with Webpack 5, Tailwind CSS v4 and live reload.
+
+> [!NOTE]
+> **Learning project.** I made this to understand how Webpack works, and I no longer update it. For a new site, [Vite](https://vite.dev) is easier.
 
 ## Features
 
@@ -20,7 +23,7 @@ A modern, production-ready Webpack 5 boilerplate with Tailwind CSS v4, hot modul
 1. **Clone or download this repository**
 
 ```bash
-git clone <your-repo-url> my-project
+git clone https://github.com/dilukshann7/webpack-boilerplate.git my-project
 cd my-project
 ```
 
@@ -100,9 +103,3 @@ devServer: {
 - [Webpack](https://webpack.js.org/) - Module bundler
 - [Tailwind CSS](https://tailwindcss.com/) - Utility-first CSS framework
 - [PostCSS](https://postcss.org/) - CSS transformation tool
-
----
-
-**Happy coding!**
-
-Start building your next project with this boilerplate and focus on what matters - your application logic!
